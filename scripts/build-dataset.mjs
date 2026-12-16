@@ -15,6 +15,21 @@ const hastaneler = read("hastaneler.json");
 const hastanelerKhgm = read("hastaneler-khgm.json");
 const hastanelerEk = read("hastaneler-ek.json");
 const hastanelerUni = read("hastaneler-uni.json");
+const duyuru = read("duyuru.json");
+
+const duyuruBransToplami = duyuru.branslar.reduce(
+  (s, b) => s + b.sayi,
+  0
+);
+if (
+  duyuruBransToplami !== duyuru.sozlesmeliToplam ||
+  duyuru.sozlesmeliToplam + duyuru.surekliIsci !== duyuru.toplam
+) {
+  console.error(
+    `Duyuru sayıları tutarsız: branş toplamı ${duyuruBransToplami}, sözleşmeli ${duyuru.sozlesmeliToplam}, sürekli işçi ${duyuru.surekliIsci}, genel ${duyuru.toplam}`
+  );
+  process.exit(1);
+}
 
 const index = (arr, field = "il") => {
   const m = new Map();
@@ -232,6 +247,10 @@ if (ayniVeri) {
 fs.copyFileSync(
   path.join(root, "data", "kaynaklar.json"),
   path.join(outDir, "kaynaklar.generated.json")
+);
+fs.writeFileSync(
+  path.join(outDir, "duyuru.generated.json"),
+  JSON.stringify(duyuru)
 );
 console.log(
   `OK: ${iller.length} il, ${kpss.length} alım kaydı, dönemler: ${donemler.join(", ")}`

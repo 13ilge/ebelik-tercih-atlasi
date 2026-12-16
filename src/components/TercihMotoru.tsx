@@ -9,6 +9,7 @@ import { sayi } from "@/lib/format";
 import { puanAyristir } from "@/lib/puan";
 import type { Mod } from "@/lib/types";
 import AltPanel from "./AltPanel";
+import DuyuruSeridi from "./DuyuruSeridi";
 import KaynakModal from "./KaynakModal";
 import Logo from "./Logo";
 import MobilIlArama from "./MobilIlArama";
@@ -222,6 +223,7 @@ export default function TercihMotoru() {
       >
         Haritayı geç, panele git
       </a>
+      <DuyuruSeridi />
       <header
         onMouseEnter={() => setCekmece(false)}
         className="z-30 border-b border-slate-200 bg-white/95 px-3 py-2 backdrop-blur sm:px-4 sm:py-2.5"

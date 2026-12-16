@@ -14,7 +14,14 @@ import {
   Trash2,
   X,
 } from "lucide-react";
-import { alimGetir, dataset, donemKadro, ilHaritasi, meta } from "@/lib/data";
+import {
+  alimGetir,
+  dataset,
+  donemKadro,
+  duyuru,
+  ilHaritasi,
+  meta,
+} from "@/lib/data";
 import { puanStr, sayi, tarihStr, tl } from "@/lib/format";
 import { kaydirmaKilidiAl } from "@/lib/kaydirma-kilidi";
 import { ILETISIM_EPOSTA } from "@/lib/site";
@@ -495,6 +502,12 @@ export default function AltPanel({
         <div className="mt-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-1 border-t border-slate-200 pt-3 text-xs text-slate-400">
           <span>Bağımsız bilgilendirme aracı; resmî tercih kaynağı değildir.</span>
           <span className="flex items-center gap-2">
+            <Link
+              href={`/duyuru/${duyuru.slug}`}
+              className="py-1 font-medium text-slate-500 underline underline-offset-2 transition hover:text-sky-800"
+            >
+              2026 alımı
+            </Link>
             <button
               onClick={onKaynak}
               className="py-1 font-medium text-slate-500 underline underline-offset-2 transition hover:text-sky-800"

@@ -2,6 +2,12 @@
   "uyari": "Bu sitedeki veriler kamuya açık kaynaklardan derlenmiştir; resmî atama/tercih kaynağı değildir. Tercih yapmadan önce ÖSYM ve Sağlık Bakanlığı'nın resmî duyurularını esas alın. Taban puanlar ilgili dönemde o ile yerleşen en düşük puanı gösterir ve sonraki dönemler için kesinlik taşımaz.",
   "kaynaklar": [
     {
+      "baslik": "38.000 Personel İstihdamına İlişkin Duyuru (2026)",
+      "aciklama": "Sağlık Bakanlığı Yönetim Hizmetleri Genel Müdürlüğü'nün 16 Aralık 2026 tarihli resmî duyurusu: KPSS puanı esas alınarak 29.061 sözleşmeli personel (12.966 hemşire, 3.246 ebe, 1.221 sağlık lisansiyeri, 9.678 sağlık teknikeri/teknisyeni, 1.950 diğer hizmet sınıfları) ve 8.939 sürekli işçi olmak üzere toplam 38.000 personel istihdam edilecek. Ebe kontenjanı yalnızca branş toplamıdır; tercih kılavuzu, il bazlı kadro dağılımı ve başvuru tarihleri henüz yayımlanmadı.",
+      "url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html",
+      "tarih": "16 Aralık 2026"
+    },
+    {
       "baslik": "Ebe atama taban puanları (KPSS-2024/5) — resmî yerleştirme listesi",
       "aciklama": "Sağlık Bakanlığı sözleşmeli sağlık personeli pozisyonlarına yerleştirme sonuçlarına ilişkin en küçük ve en büyük puanlar listesi (KPSS-2024/5, lisans). 671 ebe programı, 2.000 kadro; veri setindeki 2024/5 kayıtları bu belgeyle birebir doğrulandı (81/81 il, uyuşmazlık yok). Zonguldak kontenjan düzeltmesi (4 → 8) de bu belgeyle teyit edildi. Belge depoda: data/kaynaklar/minmax_lisansdt04032024.pdf",
       "url": "https://www.osym.gov.tr",

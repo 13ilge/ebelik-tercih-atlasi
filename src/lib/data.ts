@@ -1,10 +1,14 @@
 import datasetJson from "@/data/provinces.generated.json";
 import kaynaklarJson from "@/data/kaynaklar.generated.json";
+import duyuruJson from "@/data/duyuru.generated.json";
 import { slugla } from "./metin";
-import type { Alim, Dataset, Il, KaynakBilgileri } from "./types";
+import type { Alim, Dataset, Duyuru, Il, KaynakBilgileri } from "./types";
 
 export const dataset = datasetJson as unknown as Dataset;
 export const kaynakBilgileri = kaynaklarJson as KaynakBilgileri;
+export const duyuru = duyuruJson as Duyuru;
+export const duyuruEbe =
+  duyuru.branslar.find((b) => b.vurgu) ?? duyuru.branslar[0];
 
 export const meta = dataset.meta;
 

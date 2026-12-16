@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Plus } from "lucide-react";
+import { Megaphone, Plus } from "lucide-react";
 import {
   alimGetir,
   dataset,
   dogumOrani,
   donemIstatistigi,
+  duyuru,
+  duyuruEbe,
   ilSlug,
   kaynakBilgileri,
   medyanKira,
@@ -178,6 +180,25 @@ export default async function IlSayfasi(props: PageProps<"/il/[slug]">) {
           <b>{son.donem}</b>: taban puan <b>{puanStr(son.taban)}</b>,{" "}
           <b>{son.kontenjan}</b> ebe kadrosu.
         </p>
+
+        <aside className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1.5 rounded-xl border border-sky-200 bg-sky-50 px-4 py-3 text-sm text-sky-950">
+          <Megaphone
+            className="h-4 w-4 shrink-0 text-sky-700"
+            aria-hidden="true"
+          />
+          <p className="min-w-0 flex-1 leading-snug">
+            <b>2026 alımı:</b> Sağlık Bakanlığı{" "}
+            {sayi(duyuru.sozlesmeliToplam)} sözleşmeli personel içinde{" "}
+            {sayi(duyuruEbe.sayi)} ebe duyurdu; il bazlı dağılım ve kılavuz
+            henüz yayımlanmadı.
+          </p>
+          <Link
+            href={`/duyuru/${duyuru.slug}`}
+            className="shrink-0 font-semibold text-sky-800 underline underline-offset-2 hover:text-sky-900"
+          >
+            Duyuruyu incele →
+          </Link>
+        </aside>
 
         <Link
           href={`/?il=${slug}`}
@@ -398,6 +419,13 @@ export default async function IlSayfasi(props: PageProps<"/il/[slug]">) {
             className="font-medium text-sky-800 underline underline-offset-2 hover:text-sky-900"
           >
             Gizlilik
+          </Link>{" "}
+          ·{" "}
+          <Link
+            href={`/duyuru/${duyuru.slug}`}
+            className="font-medium text-sky-800 underline underline-offset-2 hover:text-sky-900"
+          >
+            2026 alımı
           </Link>{" "}
           ·{" "}
           <a

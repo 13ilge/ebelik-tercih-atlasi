@@ -1,0 +1,73 @@
+{
+  "slug": "2026-38-bin-alim",
+  "baslik": "Sağlık Bakanlığı 38.000 Personel Alımı (2026)",
+  "kisaBaslik": "38.000 personel alımı",
+  "kurum": "Sağlık Bakanlığı Yönetim Hizmetleri Genel Müdürlüğü (YHGM)",
+  "yayinTarihi": "2026-12-16",
+  "url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html",
+  "ozet": "Sağlık Bakanlığı, 16 Aralık 2026'da 38.000 personel istihdamına ilişkin resmî duyuruyu yayımladı. Alımın 29.061'i KPSS puanı esas alınarak yapılacak sözleşmeli personelden, 8.939'u sürekli işçiden oluşuyor. Sözleşmeli personel içinde 3.246 ebe yer alıyor.",
+  "surec": "Duyuruya göre sözleşmeli sağlık personeli alımı için tercih kılavuzunun hazırlanması amacıyla gerekli bilgiler ÖSYM'ye, sürekli işçi alımına ilişkin başvuru kılavuzları İŞKUR'a iletilecek; başvuru ve tercih süreçlerine ilişkin detaylar daha sonra kamuoyuyla paylaşılacak.",
+  "toplam": 38000,
+  "sozlesmeliToplam": 29061,
+  "surekliIsci": 8939,
+  "branslar": [
+    { "ad": "Hemşire", "sayi": 12966 },
+    { "ad": "Ebe", "sayi": 3246, "vurgu": true },
+    { "ad": "Sağlık lisansiyeri", "sayi": 1221 },
+    { "ad": "Sağlık teknikeri/teknisyeni", "sayi": 9678 },
+    { "ad": "Diğer hizmet sınıfları", "sayi": 1950 }
+  ],
+  "beklenenler": [
+    "ÖSYM tercih kılavuzu ve tercih tarihleri",
+    "İl, ilçe ve hastane bazlı ebe kadro dağılımı",
+    "Hangi KPSS yılı ve puan türünün kullanılacağı",
+    "Taban puan, başvuru koşulları ve nitelik kodları"
+  ],
+  "zamanCizelgesi": [
+    {
+      "tarih": "2026-10-17",
+      "baslik": "Cumhurbaşkanı Erdoğan: 38 bin hekim dışı personel alımı",
+      "aciklama": "İstanbul'daki törende 2026 yılı bitmeden 38 bin hekim dışı personel alım ilanına çıkılacağı açıklandı.",
+      "url": "https://tccb.gov.tr/haberler/410/166600/-insanimiza-kaliteli-hizli-ve-etkin-saglik-hizmetleri-sunuyoruz-"
+    },
+    {
+      "tarih": "2026-11-16",
+      "baslik": "Sağlık Bakanı Memişoğlu: çalışmalar son aşamada",
+      "aciklama": "TBMM Plan ve Bütçe Komisyonu'nda alıma ilişkin ayrıntıların en kısa sürede kamuoyuyla paylaşılacağı belirtildi.",
+      "url": "https://www.saglik.gov.tr/TR-127107/saglik-bakanliginin-2027-yili-butcesi-tbmm-plan-ve-butce-komisyonunda-kabul-edildi.html"
+    },
+    {
+      "tarih": "2026-12-16",
+      "baslik": "Resmî duyuru: branş dağılımı açıklandı",
+      "aciklama": "YHGM, 29.061 sözleşmeli personel ve 8.939 sürekli işçi alımına ilişkin duyuruyu yayımladı. Sözleşmeli personel içinde 3.246 ebe bulunuyor.",
+      "url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html"
+    }
+  ],
+  "kaynaklar": [
+    {
+      "baslik": "YHGM — 38.000 Personel İstihdamına İlişkin Duyuru",
+      "tarih": "16 Aralık 2026",
+      "url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html"
+    },
+    {
+      "baslik": "Cumhurbaşkanlığı — 38 bin hekim dışı personel açıklaması",
+      "tarih": "17 Ekim 2026",
+      "url": "https://tccb.gov.tr/haberler/410/166600/-insanimiza-kaliteli-hizli-ve-etkin-saglik-hizmetleri-sunuyoruz-"
+    },
+    {
+      "baslik": "Sağlık Bakanlığı — 2027 bütçesi TBMM Plan ve Bütçe Komisyonu haberi",
+      "tarih": "17 Kasım 2026",
+      "url": "https://www.saglik.gov.tr/TR-127107/saglik-bakanliginin-2027-yili-butcesi-tbmm-plan-ve-butce-komisyonunda-kabul-edildi.html"
+    },
+    {
+      "baslik": "ÖSYM — KPSS tercih kılavuzları",
+      "tarih": "2026",
+      "url": "https://www.osym.gov.tr/SinavGrubu/Menu/338"
+    },
+    {
+      "baslik": "ÖSYM — 2026 sınav takvimi",
+      "tarih": "2026",
+      "url": "https://www.osym.gov.tr/Sayfa/SinavTakvimi"
+    }
+  ]
+}

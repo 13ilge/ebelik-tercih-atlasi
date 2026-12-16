@@ -77,4 +77,41 @@ export interface KaynakBilgileri {
   kaynaklar: Kaynak[];
 }
 
+export interface DuyuruBrans {
+  ad: string;
+  sayi: number;
+  vurgu?: boolean;
+}
+
+export interface DuyuruOlay {
+  tarih: string;
+  baslik: string;
+  aciklama: string;
+  url: string;
+}
+
+export interface DuyuruKaynak {
+  baslik: string;
+  tarih: string;
+  url: string;
+}
+
+export interface Duyuru {
+  slug: string;
+  baslik: string;
+  kisaBaslik: string;
+  kurum: string;
+  yayinTarihi: string;
+  url: string;
+  ozet: string;
+  surec: string;
+  toplam: number;
+  sozlesmeliToplam: number;
+  surekliIsci: number;
+  branslar: DuyuruBrans[];
+  beklenenler: string[];
+  zamanCizelgesi: DuyuruOlay[];
+  kaynaklar: DuyuruKaynak[];
+}
+
 export type Mod = "puan" | "uygunluk";
